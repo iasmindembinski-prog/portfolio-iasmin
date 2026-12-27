@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>TG Ateliê — Cuias Resinadas</title>
+    <meta name="robots" content="noindex" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="css/temas.css">
+<script src="js/tema.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&display=swap" rel="stylesheet">
+</head>
+  <body>
+    <svg width="0" height="0" class="absolute">
+      <symbol
+        id="cu"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.3"
+        stroke-linecap="round"
+      >
+        <path d="M6 9h12M7 9c-3 5-1 10 2 11h6c3-1 5-6 2-11M8 22h8M13 9l4-6h3" />
+      </symbol>
+    </svg>
+
+    <header class="sticky z-20 topo border-b" style="top: env(safe-area-inset-top, 0)">
+      <div class="barra">
+        <button id="ham" type="button" class="icone" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <a href="#" class="logo"><img id="logo" src="img/logo.webp" alt="TG Ateliê" /></a>
+        <nav id="menu" class="menu"></nav>
+        <button id="sac" type="button" class="icone" aria-label="Abrir sacola de encomenda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6zM9 9V6a3 3 0 0 1 6 0v3"/></svg><b id="bag-count" hidden>0</b></button>
+        <div class="abas border">
+          <button class="tab" aria-selected="true" data-en="Retail &amp; Keepsakes">Varejo &amp; Afetivas</button>
+          <button class="tab" aria-selected="false" data-en="Wholesale (15+)">Atacado (+15 un.)</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div id="varejo">
+        <section class="grid md:grid-cols-2 gap-8 items-center !pt-8">
+          <div class="text-center md:text-left">
+            <h1 class="marca"><img class="claro" src="img/titulo.webp" width="1040" height="409" alt="TG Ateliê — Cuias Resinadas"><img class="escuro" src="img/titulo-escuro.webp" width="1040" height="409" alt="TG Ateliê — Cuias Resinadas"><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></h1>
+            <p
+              class="frase"
+              data-en="Each gourd is handcrafted, with attention to detail and a flawless finish."
+            >
+              Cada cuia é feita de forma artesanal, com atenção aos detalhes e acabamento impecável.
+            </p>
+            <div class="flex flex-wrap gap-3 justify-center md:justify-start">
+              <a class="btn p cta ver" href="#colecoes" data-en="See collections">Ver coleções</a
+              ><a
+                class="btn cta zap"
+                href="https://wa.me/5555999021675"
+                target="_blank"
+                rel="noopener"
+                data-en="Talk to the studio"
+                >Falar com o ateliê</a
+              >
+            </div>
+          </div>
+          <div>
+            <div id="stage" class="relative w-full max-w-xl mx-auto aspect-[1/1.1]"></div>
+            <div class="flex items-center gap-3 max-w-md mx-auto mt-4">
+              <svg width="48" height="48" viewBox="0 0 48 48" class="-rotate-90">
+                <circle cx="24" cy="24" r="20" fill="none" class="anel-f" stroke-width="3" />
+                <circle
+                  id="ring"
+                  cx="24"
+                  cy="24"
+                  r="20"
+                  fill="none"
+                  class="anel-v"
+                  stroke-width="3"
+                  pathLength="100"
+                  stroke-dasharray="100"
+                  stroke-dashoffset="100"
+                />
+              </svg>
+              <div class="flex-1">
+                <div id="num" class="text-sm"></div>
+                <b id="nome"></b><small id="seg" class="block"></small>
+              </div>
+              <button class="seta" id="ant" aria-label="Anterior">←</button
+              ><button class="seta" id="prox" aria-label="Próxima">→</button>
+            </div>
+          </div>
+        </section>
+        <div class="mq"><div id="mq"></div></div>
+        <section id="colecoes">
+          <div class="tt">
+            <p class="eb" data-en="Exclusive collections">Coleções exclusivas</p>
+            <h2>
+              <span data-en="Four lines,">Quatro linhas,</span
+              ><em data-en="each with its own soul.">cada uma com sua alma.</em>
+            </h2>
+            <p>
+              Cada linha traduz uma estética única, pensada para acompanhar o seu mate com elegância e
+              personalidade.
+            </p>
+          </div>
+          <div id="filtros" class="flex flex-wrap justify-center gap-2 my-6"></div>
+          <article id="col" class="card grid md:grid-cols-2 gap-6 items-center" aria-live="polite"></article>
+        </section>
+        <section id="personalize"><div class="tt">
+                <p class="eb" data-en="Visual guide">Guia visual</p>
+                <h2>
+                  <span data-en="Customize">Personalize</span><em><b id="gira">a sua cuia</b></em>
+                </h2>
+                <p>Em apenas 4 passos simples, montamos juntas uma peça que é a sua cara.</p>
+              </div><ol class="cuias"><li><svg class="forma" viewBox="0 0 100 141" preserveAspectRatio="none" aria-hidden="true"><path d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z"/><path class="fio" d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z" transform="translate(4 5) scale(.92 .93)"/></svg><b>1.</b><h3>Escolha a linha</h3><div class="fotos f0"><img src="img/cuia-glam.webp" alt=""></div><p>Escolha a linha que mais combina com você.</p><button type="button" class="escolher" data-abrir="linha" aria-label="Escolher: Escolha a linha">Escolher</button></li><li><svg class="forma" viewBox="0 0 100 141" preserveAspectRatio="none" aria-hidden="true"><path d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z"/><path class="fio" d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z" transform="translate(4 5) scale(.92 .93)"/></svg><b>2.</b><h3>Modelo da cuia</h3><div class="fotos f1"><img src="img/modelo-madeira.webp" alt=""><img src="img/modelo-porongo-natural.webp" alt=""><img src="img/modelo-porongo-vermelho.webp" alt=""></div><p>Defina o material e o formato do corpo da cuia.</p><button type="button" class="escolher" data-abrir="modelo" aria-label="Escolher: Modelo da cuia">Escolher</button></li><li><svg class="forma" viewBox="0 0 100 141" preserveAspectRatio="none" aria-hidden="true"><path d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z"/><path class="fio" d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z" transform="translate(4 5) scale(.92 .93)"/></svg><b>3.</b><h3>Bocal e base</h3><div class="fotos f2"><img src="img/mini/perolado.webp" alt=""><img src="img/mini/ouro.webp" alt=""></div><p>Personalize as cores, resina e folhas de ouro.</p><button type="button" class="escolher" data-abrir="bocal" aria-label="Escolher: Bocal e base">Escolher</button></li><li><svg class="forma" viewBox="0 0 100 141" preserveAspectRatio="none" aria-hidden="true"><path d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z"/><path class="fio" d="M8 4H92Q97 4 97 11C97 20 90 22 88 30C86 40 99 58 99 82C99 107 88 120 87 128Q87 137 79 137H21Q13 137 13 128C12 120 1 107 1 82C1 58 14 40 12 30C10 22 3 20 3 11Q3 4 8 4Z" transform="translate(4 5) scale(.92 .93)"/></svg><b>4.</b><h3>Acessórios</h3><div class="fotos f3"><img src="img/mini/borboleta.webp" alt=""><img src="img/mini/coracao.webp" alt=""><img src="img/mini/patinha.webp" alt=""><img src="img/mini/florzinha.webp" alt=""></div><p>Adicione pingentes, strass, flores e símbolos.</p><button type="button" class="escolher" data-abrir="acessorios" aria-label="Escolher: Acessórios">Escolher</button></li></ol></section>
+        <section id="catalogo"><div class="tt">
+            <p class="eb">Catálogo de detalhes</p>
+            <h2><span>Bocal, base,</span><em>acessórios &amp; flores.</em></h2>
+            <p>Conheça as opções disponíveis para deixar a sua cuia verdadeiramente única.</p>
+          </div><div class="cats"><article class="cat"><h3><svg aria-hidden="true"><use href="#cu"/></svg>Bocal e base</h3><div class="pecas"><img src="img/pigmentos.webp" alt="Pigmentos em pó"><img src="img/folhas-metalicas.webp" alt="Folhas metálicas"></div><p>Algumas cores: pigmentos perolados e metálicos (laranja, rosa, azul, preto, branco, dourado, bronze e mais). Folhas de ouro: champanhe, rosé, prata, vermelho, azul, verde e roxo.</p><button type="button" class="btn p" data-abrir="bocal" aria-label="Ver opções de Bocal e base">Ver opções / Escolher</button></article><article class="cat"><h3><svg aria-hidden="true"><use href="#cu"/></svg>Flores secas hortênsias</h3><div class="pecas"><img src="img/hortensias.webp" alt="Hortênsias secas"></div><p>Pétalas naturais desidratadas em branco, salmão, rosa claro, rosa pink, azul bebê, azul royal, lilás, amarelo, verde água, vinho, marsala, terracota e dourado.</p><button type="button" class="btn p" data-abrir="flores" aria-label="Ver opções de Flores secas hortênsias">Ver opções / Escolher</button></article><article class="cat"><h3><svg aria-hidden="true"><use href="#cu"/></svg>Acessórios clássicos</h3><div class="pecas"><img src="img/acessorios.webp" alt="Borboletas, corações, letras e flores"></div><button type="button" class="btn p" data-abrir="classicos" aria-label="Ver opções de Acessórios clássicos">Ver opções / Escolher</button></article><article class="cat"><h3><svg aria-hidden="true"><use href="#cu"/></svg>Símbolos, pets e strass</h3><div class="pecas"><img src="img/simbolos-pets-strass.webp" alt="Símbolos, pets e strass"></div><button type="button" class="btn p" data-abrir="especiais" aria-label="Ver opções de Símbolos, pets e strass">Ver opções / Escolher</button></article></div></section>
+        <section id="bastidores"><div class="tt"><p class="eb">Em movimento</p><h2><span>Bastidores</span><em>em vídeo.</em></h2><p>Um pouco de como cada cuia ganha forma no ateliê.</p></div><div class="reels"><article class="reel" data-reel="1"><img src="img/antes-flor.webp" alt="Hortênsia da Serra Gaúcha"><a href="https://instagram.com/tarci.resina" target="_blank" rel="noopener">▶ Ver no Instagram</a></article><article class="reel" data-reel="2"><img src="img/depois-cuia.webp" alt="Bocal com hortênsias azuis"><a href="https://instagram.com/tarci.resina" target="_blank" rel="noopener">▶ Ver no Instagram</a></article><article class="reel" data-reel="3"><img src="img/buque-e-cuia.webp" alt="Cuia com flores ao lado de um buquê"><a href="https://instagram.com/tarci.resina" target="_blank" rel="noopener">▶ Ver no Instagram</a></article></div></section><section id="afetivas">
+          <div class="tt">
+            <p class="eb" data-en="Keepsake gourds">Cuias afetivas</p>
+            <h2><span data-en="Your idea">Sua ideia</span><em data-en="is welcome!">é bem-vinda!</em></h2>
+          </div>
+          <div class="af">
+            <figure><div class="ad-slider"><img src="img/depois-cuia.webp" alt="Depois: cuia resinada com hortênsias"><img class="antes" src="img/antes-flor.webp" alt="Antes: flor de hortênsia na mão"><span class="rot a">Antes</span><span class="rot d">Depois</span><i class="fio-ad" aria-hidden="true">⇆</i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: arraste para o lado"></div><figcaption><span>Antes: a flor</span><span class="d">Depois: eternizada na cuia</span></figcaption></figure>
+            <div>
+              <p class="fq">
+                “Viu uma inspiração ou tem algo em mente? Pode me enviar. Você imagina, a gente cria juntas.”
+              </p>
+              <ol id="tempo"></ol>
+              <a
+                class="btn p"
+                href="https://wa.me/5555999021675?text=Ol%C3%A1!%20Quero%20eternizar%20minhas%20flores%20em%20uma%20cuia."
+                target="_blank"
+                rel="noopener"
+                >Quero eternizar minhas flores</a
+              >
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="atacado" hidden>
+        <section>
+          <span class="selo">Pedido mínimo: 15 unidades</span>
+          <div class="tt">
+            <p class="eb" data-en="For stores and events">Para lojas e eventos</p>
+            <h2>
+              <span data-en="Wholesale,">Atacado,</span><em data-en="standard models.">modelos padrão.</em>
+            </h2>
+          </div>
+          <p>
+            Cuias resinadas com acabamento padronizado de ateliê para eventos, brindes corporativos,
+            casamentos e revenda. Prazos planejados conforme a quantidade do lote — recomendamos agendar com
+            antecedência.
+          </p>
+          <div class="mods">
+            <article>
+              <img src="img/atacado-classica-lisa.webp" alt="Clássica Lisa" />
+              <div>
+                <h3>Clássica Lisa</h3>
+                <p>
+                  Porongo selecionado com resina em cor sólida (rosé, creme, preta ou vermelha) e alto brilho.
+                </p>
+                <b>Faixa unitária: sob consulta</b>
+              </div>
+            </article>
+            <article>
+              <img data-x="natural" alt="Marmorizada + Ouro" />
+              <div>
+                <h3>Marmorizada + Ouro</h3>
+                <p>Efeito marmorizado suave com toques discretos de folha de ouro champanhe.</p>
+                <b>Faixa unitária: sob consulta</b>
+              </div>
+            </article>
+            <article>
+              <img data-x="madeira" alt="Madeira Bocal Resinado" />
+              <div>
+                <h3>Madeira Bocal Resinado</h3>
+                <p>Cuia em madeira com resina no bocal, na cor da paleta da sua marca ou evento.</p>
+                <b>Faixa unitária: sob consulta</b>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section>
+          <div class="tt">
+            <p class="eb" data-en="Priced separately">Valores separados</p>
+            <h2><span data-en="Add-ons">Adicionais</span><em data-en="your way.">do seu jeito.</em></h2>
+          </div>
+          <div class="tab-ad">
+            <div class="ad">
+              <b>Pingente</b><span>Pingente delicado no bocal: coração, borboleta, inicial etc.</span
+              ><em>sob consulta</em>
+            </div>
+            <div class="ad">
+              <b>Acabamento extra</b><span>Camada adicional de folha de ouro, glitter fino ou strass.</span
+              ><em>sob consulta</em>
+            </div>
+            <div class="ad">
+              <b>Embalagem presente</b><span>Embalagem individual pronta para presentear em eventos.</span
+              ><em>sob consulta</em>
+            </div>
+            <div class="ad">
+              <b>Gravação personalizada</b><span>Nome, data ou logomarca aplicada na peça.</span
+              ><em>sob consulta</em>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="pedido">
+        <div class="tt">
+          <p class="eb" data-en="Pre-order">Pré-pedido</p>
+          <h2><span data-en="Your gourd">Sua cuia</span><em id="tp"></em></h2>
+        </div>
+        <form id="form" class="card grid gap-3 max-w-xl mx-auto mt-5">
+          <label>Nome completo<input name="Nome" required /></label
+          ><label
+            >Linha<select name="Linha">
+              <option>Flores Naturais</option>
+              <option>Glam</option>
+              <option>Romance</option>
+              <option>Imperial</option>
+            </select></label
+          ><label>Quantidade<input name="Quantidade" type="number" value="1" min="1" required /></label>
+          <fieldset id="fa" hidden disabled>
+            <label
+              >Modelo<select name="Modelo">
+                <option>Clássica Lisa</option>
+                <option>Marmorizada + Ouro</option>
+                <option>Madeira Bocal Resinado</option>
+              </select></label
+            >
+            <p><b>Adicionais desejados</b></p>
+            <div class="chk">
+              <label><input type="checkbox" name="Adicional" value="Pingente" /> Pingente</label
+              ><label
+                ><input type="checkbox" name="Adicional" value="Acabamento extra" /> Acabamento extra</label
+              ><label
+                ><input type="checkbox" name="Adicional" value="Embalagem presente" /> Embalagem
+                presente</label
+              ><label
+                ><input type="checkbox" name="Adicional" value="Gravação personalizada" /> Gravação
+                personalizada</label
+              >
+            </div>
+          </fieldset>
+          <label>Detalhes (cores, nome, flores)<textarea name="Detalhes" rows="3"></textarea></label
+          ><button class="btn p">Enviar pelo WhatsApp</button
+          ><small>Nada é salvo: a página só monta a mensagem.</small>
+        </form>
+      </section>
+
+      <section id="sobre" class="text-center">
+        <div class="tt">
+          <p class="eb" data-en="Our story">Nossa história</p>
+          <h2><span data-en="About">Sobre o</span><em data-en="TG Ateliê.">TG Ateliê.</em></h2>
+        </div>
+        <p class="max-w-2xl mx-auto mt-3">
+          Nascido em Alegrete, RS, o TG Ateliê une a tradição do chimarrão gaúcho à delicadeza da arte em
+          resina. Cada peça passa por um processo inteiramente manual — da escolha do porongo ou da madeira à
+          composição das cores, folhas de ouro e flores naturais.
+        </p>
+        <p class="max-w-2xl mx-auto my-3">
+          Acreditamos que o mate é um momento de pausa, afeto e conexão. Por isso, cuidamos de cada curva,
+          brilho e acabamento para que a sua cuia chegue às suas mãos como uma verdadeira joia artesanal.
+        </p>
+        <a class="underline" href="https://instagram.com/tarci.resina" target="_blank" rel="noopener"
+          >Acompanhe os bastidores em @TARCI.RESINA</a
+        >
+      </section>
+      <section>
+        <div class="tt">
+          <p class="eb" data-en="Testimonials">Depoimentos</p>
+          <h2><span data-en="Stories">Histórias</span><em data-en="over mate.">que dão mate.</em></h2>
+        </div>
+        <p class="text-center text-sm">Exemplos ilustrativos</p>
+        <div id="dep" class="grid md:grid-cols-3 gap-4 mt-4"></div>
+      </section>
+      <section id="faq">
+        <div class="tt">
+          <p class="eb" data-en="FAQ">FAQ</p>
+          <h2><span data-en="Frequently asked">Perguntas</span><em data-en="questions.">frequentes.</em></h2>
+        </div>
+        <div id="qs" class="max-w-2xl mx-auto mt-5 grid gap-2"></div>
+      </section>
+    </main>
+    <footer class="rodape border-t px-5 py-10 pb-24">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-wrap items-center gap-6 justify-center md:justify-start">
+          <img id="logo2" alt="TG Ateliê" class="w-32 h-32" />
+          <p class="fq flex-1 min-w-[15rem]">
+            “Feitas para acompanhar histórias, celebrar momentos e tornar cada detalhe inesquecível.”
+          </p>
+          <a class="btn p soc" href="https://wa.me/5555999021675" target="_blank" rel="noopener"
+            ><i class="ic" style="background: linear-gradient(135deg, #5df777, #0f8f55)"
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.500-1.300A9 9 0 1 0 12 3z"/><path fill="#fff" d="M9.100 7.500c.4 0 .7-.1.9.4l.8 1.900c.1.3-.3.7-.6 1.100.7 1.400 1.800 2.400 3.200 3.100.4-.4.7-1 1-.9l1.900.9c.3.2.2 1-.2 1.500-.5.6-1.300.9-2 .8-3.300-.5-6.200-3.500-6.600-5.900-.2-1.200.7-2.900 1.600-2.900z"/></svg></i
+            >WhatsApp (55) 999 021675</a
+          >
+        </div>
+        <div
+          class="flex flex-wrap justify-between items-center gap-4 border-t linha mt-6 pt-5 text-sm"
+        >
+          <div class="flex flex-wrap items-center gap-4">
+            <a class="underline" href="#" data-aba="0">Varejo &amp; Afetivas</a
+            ><a class="underline" href="#" data-aba="1">Atacado (+15 un.)</a
+            ><a
+              class="soc flex items-center gap-2 font-semibold"
+              href="https://instagram.com/tarci.resina"
+              target="_blank"
+              rel="noopener"
+              ><i
+                class="ic"
+                style="background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5)"
+                ><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M17.500 6.500h.01" stroke-linecap="round" /></svg></i
+              >Instagram @TARCI.RESINA</a
+            >
+          </div>
+          <span>TG Ateliê · Alegrete, RS · Privacidade: só o tema escolhido fica salvo neste navegador</span>
+        </div>
+      </div>
+    </footer>
+    <div class="fixed right-4 z-30 text-right" style="bottom: calc(1rem + env(safe-area-inset-bottom, 0px))">
+      <div id="a11" hidden class="card shadow-lg mb-2 grid grid-cols-2 gap-2">
+        <button class="fl" data-a="pt">PT</button><button class="fl" data-a="en">EN</button
+        ><button class="fl" data-a="+">A+</button><button class="fl" data-a="-">A−</button
+        ><div class="temas col-span-2" role="group" aria-label="Tema de cores"><button type="button" class="fl" data-tema="light">Claro</button><button type="button" class="fl" data-tema="high-contrast">Alto contraste</button><button type="button" class="fl" data-tema="dark">Noturno</button></div>
+      </div>
+      <button
+        id="abrir"
+        aria-label="Acessibilidade"
+        aria-expanded="false"
+        class="w-14 h-14 rounded-full acess text-2xl border-2"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          class="w-8 h-8 mx-auto"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="10.5" />
+          <circle cx="12" cy="6.5" r="1.3" fill="currentColor" />
+          <path d="M6.5 9.5l5.5 1 5.5-1M12 10.5v3.5l-3 5M12 14l3 5" />
+        </svg>
+      </button>
+    </div>
+    <link rel="stylesheet" href="css/estilo.css" />
+<link rel="stylesheet" href="css/componentes-tema.css">
+<link rel="stylesheet" href="css/sacola.css">
+<link rel="stylesheet" href="css/extras.css">
+    <dialog id="janela" aria-labelledby="jt"></dialog>
+<div id="bag-overlay" hidden></div>
+<aside id="bag-drawer" class="w-full max-w-sm translate-x-full" role="dialog" aria-labelledby="bt" inert>
+<header><h2 id="bt">Minha Sacola</h2><button type="button" id="bag-close" aria-label="Fechar sacola">✕</button></header>
+<ul id="bag-list"></ul>
+<footer><label for="bag-obs">Observações</label><textarea id="bag-obs" rows="3" placeholder="Inicial M, qual acessório vai em cada cuia, data do evento"></textarea>
+<button type="button" id="bag-send" class="btn p">Enviar pedido no WhatsApp</button><button type="button" id="bag-clear" class="btn">Limpar sacola</button></footer>
+</aside>
+<div id="bag-toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+<script src="js/sacola.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/vitrine.js"></script>
+  </body>
+</html>

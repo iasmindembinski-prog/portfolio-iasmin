@@ -1,0 +1,20 @@
+/* Frases com letra mais legível */
+body .fq{font-family:'Lora',Georgia,serif;font-style:normal;font-weight:500;font-size:1.3rem;line-height:1.7;color:var(--heading)}
+.rodape .ic svg{width:1.6rem;height:1.6rem}.rodape .btn.p .ic::after{display:none}
+/* Bastidores */
+.reels{display:grid;grid-auto-flow:column;grid-auto-columns:75%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory}@media(min-width:750px){.reels{grid-auto-columns:1fr;max-width:60rem;margin:auto}}
+.reel{position:relative;aspect-ratio:9/16;border-radius:1.5rem;overflow:hidden;border:2px solid var(--gold);scroll-snap-align:center;background:var(--soft)}
+.reel img,.reel video{width:100%;height:100%;object-fit:cover}
+.reel a{position:absolute;left:50%;bottom:1rem;translate:-50% 0;white-space:nowrap;background:#2b1a18dd;color:#fff;border-radius:99px;padding:.6rem 1.1rem;font-weight:600}
+/* Antes e depois */
+.ad-slider{--p:50%;position:relative;aspect-ratio:4/3;border-radius:1rem;overflow:hidden;user-select:none}
+.ad-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ad-slider .antes{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.rot{position:absolute;top:.8rem;background:#2b1a18cc;color:#fff;border-radius:99px;padding:.2rem .8rem;font-weight:600}.rot.a{left:.8rem}.rot.d{right:.8rem}
+.fio-ad{position:absolute;top:0;bottom:0;left:var(--p);width:3px;translate:-50% 0;background:#fff;display:grid;place-items:center;font-style:normal}
+.fio-ad::before{content:'';position:absolute;width:2.8rem;height:2.8rem;border-radius:99px;background:#fff;border:2px solid #C9A24B}.fio-ad{color:#5A3A36;font-size:1.3rem;text-indent:0;isolation:isolate}.fio-ad::before{z-index:-1}
+.ad-slider input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}.ad-slider:focus-within{outline:3px solid var(--focus-ring)}
+/* Foto ampliada */
+#col img{cursor:zoom-in}
+#luz{margin:auto;padding:3.5rem 1rem 1rem;width:min(96vw,48rem);border:2px solid #C9A24B;border-radius:1.2rem;background:#1b1210;color:#fff;text-align:center}#luz::backdrop{background:#000d}
+#luz .palco{overflow:hidden;height:min(70vh,40rem);cursor:zoom-in}#luz img{width:100%;height:100%;object-fit:contain;transition:transform .25s}#luz .zoom{cursor:zoom-out}#luz .zoom img{transform:scale(2.3)}
+#luz button{position:absolute;z-index:2;width:2.8rem;height:2.8rem;border-radius:99px;background:#fff;color:#2b1a18;font-size:1.2rem}#luz button[data-f="0"]{top:.4rem;right:.6rem}#luz button[data-f="-1"]{left:.5rem;top:50%}#luz button[data-f="1"]{right:.5rem;top:50%}
