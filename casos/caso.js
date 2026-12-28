@@ -136,7 +136,7 @@ const janela = (p, tipo, controles) => {
   const cel = tipo === 'cel';
   return `<div class="viva ${cel ? 'cel' : 'pc'}" data-w="${cel ? 390 : 1440}" data-h="${cel ? 844 : 900}" data-src="${p.tela.pasta}site/index.html" data-nome="${nomeProj(p)}" data-fala="${CASOS[p.id]?.fala || 'pt en'}">
     ${cel ? '' : `<div class="viva-topo"><i></i><i></i><i></i><span>${p.tela.host}</span>${controles ? `<button type="button" class="viva-mexe">${T.mexer}</button>` : ''}<button type="button" class="viva-bt" aria-label="${T.rolar}: ${nomeProj(p)}">${PLAY}</button></div>`}
-    <div class="viva-tela">${cel ? '' : `<img src="${p.tela.pasta}capa.webp" alt="" width="1100" height="688">`}</div>
+    <div class="viva-tela">${cel ? '' : `<img src="${p.tela.pasta}capa.webp" srcset="${p.tela.pasta}capa-m.webp 640w, ${p.tela.pasta}capa.webp 1100w" sizes="(min-width:768px) 650px, 80vw" loading="lazy" alt="" width="1100" height="688">`}</div>
     ${cel ? `<div class="viva-pe"><button type="button" class="viva-mexe">${T.mexer}</button><button type="button" class="viva-bt" aria-label="${T.rolar}: ${nomeProj(p)}">${PLAY}</button></div>` : ''}
   </div>`;
 };
