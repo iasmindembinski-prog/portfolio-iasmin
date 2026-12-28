@@ -1,0 +1,15 @@
+© 2026 Iasmin Dembinski. Todos os direitos reservados.
+
+O código, o design e os textos deste portfólio estão aqui para consulta e avaliação do meu trabalho.
+Não é permitido copiar, publicar, revender ou usar em outros projetos, no todo ou em parte, sem autorização por escrito.
+
+As marcas, fotos e nomes mostrados nos casos pertencem aos seus donos.
+Bibliotecas de terceiros, como GSAP e Tailwind CSS, seguem as próprias licenças.
+
+Contato: iasmindembinskiwriter@gmail.com
+
+---
+
+© 2026 Iasmin Dembinski. All rights reserved.
+This code, design and copy are available for viewing only. No part may be copied, published, resold or reused without written permission.
+Trademarks, photos and names shown in the case studies belong to their owners. Third-party libraries keep their own licenses.
